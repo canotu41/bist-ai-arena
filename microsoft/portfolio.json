@@ -3,11 +3,11 @@
   "name": "Microsoft Copilot Portföyü",
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
-  "cash": 19834.81,
-  "total_value": 39310.41,
-  "return_pct": -21.38,
+  "cash": 12097.37,
+  "total_value": 39326.57,
+  "return_pct": -21.35,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-01 09:39",
+  "last_updated": "2026-12-01 10:39",
   "positions": [
     {
       "ticker": "GARAN",
@@ -15,7 +15,7 @@
       "sector": "Bankacılık",
       "entry": 141.7,
       "qty": 68,
-      "current": 140.9,
+      "current": 140.8,
       "stop": 127.53,
       "target": 198.38,
       "entry_ts": "2026-11-06 09:39",
@@ -27,11 +27,23 @@
       "sector": "Ulaştırma",
       "entry": 154.3,
       "qty": 64,
-      "current": 154.6,
+      "current": 155.2,
       "stop": 138.87,
       "target": 216.02,
       "entry_ts": "2026-11-25 12:39",
       "score": 73.0
+    },
+    {
+      "ticker": "THYAO",
+      "name": "Türk Hava Yolları",
+      "sector": "Ulaştırma",
+      "entry": 321.75,
+      "qty": 24,
+      "current": 321.75,
+      "stop": 289.57,
+      "target": 450.45,
+      "entry_ts": "2026-12-01 10:39",
+      "score": 71.9
     }
   ],
   "trades": [
@@ -286,6 +298,15 @@
       "price": 32.12,
       "amount": 7355.48,
       "reason": "STOP-LOSS (%-11.1)"
+    },
+    {
+      "ts": "2026-12-01 10:39",
+      "side": "BUY",
+      "ticker": "THYAO",
+      "qty": 24,
+      "price": 321.75,
+      "amount": 7722.0,
+      "reason": "Microsoft Copilot skoru 72 (>=70)"
     }
   ]
 }
