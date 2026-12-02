@@ -4,10 +4,10 @@
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
   "cash": 12097.37,
-  "total_value": 38986.97,
-  "return_pct": -22.03,
+  "total_value": 38993.77,
+  "return_pct": -22.01,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-02 12:40",
+  "last_updated": "2026-12-02 13:40",
   "positions": [
     {
       "ticker": "GARAN",
@@ -15,7 +15,7 @@
       "sector": "Bankacılık",
       "entry": 141.7,
       "qty": 68,
-      "current": 142.3,
+      "current": 142.4,
       "stop": 127.53,
       "target": 198.38,
       "entry_ts": "2026-11-06 09:39",
