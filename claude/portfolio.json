@@ -4,10 +4,10 @@
   "strategy": "Kalite+değer, seçici al + uzun tut (ROE≥%10, F/K≤35, trend üstü); backtest-kalibre",
   "initial": 50000.0,
   "cash": 4764.14,
-  "total_value": 46417.78,
-  "return_pct": -7.16,
+  "total_value": 46378.86,
+  "return_pct": -7.24,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-02 14:39",
+  "last_updated": "2026-12-03 07:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -27,11 +27,11 @@
       "sector": "Bankacılık",
       "entry": 31.58,
       "qty": 356,
-      "current": 30.44,
+      "current": 30.52,
       "stop": 28.42,
       "target": 62.84,
       "entry_ts": "2026-07-16 14:38",
-      "score": 55.9
+      "score": 55.2
     },
     {
       "ticker": "TUPRS",
@@ -39,11 +39,11 @@
       "sector": "Enerji",
       "entry": 323.75,
       "qty": 30,
-      "current": 350.5,
+      "current": 348.75,
       "stop": 291.38,
       "target": 644.26,
       "entry_ts": "2026-08-07 10:38",
-      "score": 63.0
+      "score": 62.3
     },
     {
       "ticker": "THYAO",
@@ -51,7 +51,7 @@
       "sector": "Ulaştırma",
       "entry": 305.25,
       "qty": 7,
-      "current": 316.0,
+      "current": 318.5,
       "stop": 274.73,
       "target": 607.45,
       "entry_ts": "2026-11-09 11:39",
@@ -63,7 +63,7 @@
       "sector": "Bankacılık",
       "entry": 136.1,
       "qty": 54,
-      "current": 142.5,
+      "current": 141.9,
       "stop": 122.49,
       "target": 270.84,
       "entry_ts": "2026-11-27 07:39",
