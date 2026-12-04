@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-04 13:39:52",
+  "ts": "2026-12-04 14:39:09",
   "health": {
     "ok": true,
     "live": 24,
@@ -15,30 +15,30 @@
     "PGSUS",
     "VAKBN",
     "CCOLA",
-    "BIMAS",
     "TUPRS",
+    "BIMAS",
     "KCHOL"
   ],
   "leaderboard": [
     {
       "name": "Claude AI",
-      "return_pct": -8.53
+      "return_pct": -8.79
     },
     {
       "name": "DeepSeek AI",
-      "return_pct": -11.97
+      "return_pct": -12.11
     },
     {
       "name": "Konsensüs (Claude)",
-      "return_pct": -15.23
+      "return_pct": -15.52
     },
     {
       "name": "Codex",
-      "return_pct": -17.24
+      "return_pct": -17.35
     },
     {
       "name": "Microsoft Copilot",
-      "return_pct": -22.28
+      "return_pct": -22.59
     }
   ]
 }

@@ -4,10 +4,10 @@
   "strategy": "Önce risk: düşük vol (ATR≤%3.6), RSI 40-68, MA50 üstü; seçici, uzun tut; backtest-kalibre",
   "initial": 50000.0,
   "cash": 5076.69,
-  "total_value": 41378.26,
-  "return_pct": -17.24,
+  "total_value": 41324.73,
+  "return_pct": -17.35,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-04 13:39",
+  "last_updated": "2026-12-04 14:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -27,7 +27,7 @@
       "sector": "Holding",
       "entry": 195.3,
       "qty": 38,
-      "current": 188.0,
+      "current": 188.3,
       "stop": 175.77,
       "target": 273.42,
       "entry_ts": "2026-07-16 08:38",
@@ -39,11 +39,11 @@
       "sector": "Bankacılık",
       "entry": 31.9,
       "qty": 51,
-      "current": 30.22,
+      "current": 29.84,
       "stop": 28.71,
       "target": 44.66,
       "entry_ts": "2026-08-31 11:38",
-      "score": 54.6
+      "score": 55.5
     },
     {
       "ticker": "GARAN",
@@ -51,7 +51,7 @@
       "sector": "Bankacılık",
       "entry": 129.4,
       "qty": 53,
-      "current": 140.2,
+      "current": 139.6,
       "stop": 116.46,
       "target": 181.16,
       "entry_ts": "2026-09-17 09:38",
@@ -63,7 +63,7 @@
       "sector": "Ulaştırma",
       "entry": 312.0,
       "qty": 19,
-      "current": 317.5,
+      "current": 317.25,
       "stop": 280.8,
       "target": 436.8,
       "entry_ts": "2026-11-26 07:39",
@@ -75,7 +75,7 @@
       "sector": "Ulaştırma",
       "entry": 154.1,
       "qty": 40,
-      "current": 150.2,
+      "current": 150.3,
       "stop": 138.69,
       "target": 215.74,
       "entry_ts": "2026-11-30 07:39",
@@ -87,11 +87,11 @@
       "sector": "Gıda",
       "entry": 79.9,
       "qty": 13,
-      "current": 82.5,
+      "current": 81.5,
       "stop": 71.91,
       "target": 111.86,
       "entry_ts": "2026-12-01 10:39",
-      "score": 60.0
+      "score": 62.1
     }
   ],
   "trades": [
