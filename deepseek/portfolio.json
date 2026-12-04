@@ -15,9 +15,9 @@
       "take_profit": 265.28,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 186.7,
-      "unrealized_pnl": -225.40000000000026,
-      "unrealized_pnl_pct": -4.987277353689573,
+      "current_price": 186.3,
+      "unrealized_pnl": -234.59999999999974,
+      "unrealized_pnl_pct": -5.190839694656483,
       "days_held": 0,
       "deepscore_at_entry": 62.4
     },
@@ -33,9 +33,9 @@
       "take_profit": 432.34,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 329.0,
-      "unrealized_pnl": 245.0,
-      "unrealized_pnl_pct": 2.73224043715847,
+      "current_price": 327.25,
+      "unrealized_pnl": 196.0,
+      "unrealized_pnl_pct": 2.185792349726776,
       "days_held": 0,
       "deepscore_at_entry": 67.4
     },
@@ -51,9 +51,9 @@
       "take_profit": 41.72,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 30.32,
-      "unrealized_pnl": -128.1799999999996,
-      "unrealized_pnl_pct": -1.8770226537216776,
+      "current_price": 30.26,
+      "unrealized_pnl": -141.43999999999934,
+      "unrealized_pnl_pct": -2.0711974110032267,
       "days_held": 0,
       "deepscore_at_entry": 63.0
     },
@@ -69,9 +69,9 @@
       "take_profit": 179.96,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 140.2,
-      "unrealized_pnl": 372.5999999999988,
-      "unrealized_pnl_pct": 5.1762940735183625,
+      "current_price": 140.0,
+      "unrealized_pnl": 361.7999999999994,
+      "unrealized_pnl_pct": 5.026256564141026,
       "days_held": 0,
       "deepscore_at_entry": 64.0
     },
@@ -87,9 +87,9 @@
       "take_profit": 389.48,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 317.0,
-      "unrealized_pnl": 855.0,
-      "unrealized_pnl_pct": 9.878682842287695,
+      "current_price": 318.75,
+      "unrealized_pnl": 907.5,
+      "unrealized_pnl_pct": 10.48526863084922,
       "days_held": 0,
       "deepscore_at_entry": 62.4
     },
@@ -105,9 +105,9 @@
       "take_profit": 191.84,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 151.4,
-      "unrealized_pnl": 139.50000000000017,
-      "unrealized_pnl_pct": 6.544686840253351,
+      "current_price": 151.8,
+      "unrealized_pnl": 145.50000000000026,
+      "unrealized_pnl_pct": 6.826178747361025,
       "days_held": 0,
       "deepscore_at_entry": 63.8
     },
@@ -123,9 +123,9 @@
       "take_profit": 339.53,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 238.8,
-      "unrealized_pnl": -101.59999999999991,
-      "unrealized_pnl_pct": -5.049701789264409,
+      "current_price": 242.0,
+      "unrealized_pnl": -76.0,
+      "unrealized_pnl_pct": -3.7773359840954273,
       "days_held": 0,
       "deepscore_at_entry": 72.3
     }
@@ -483,7 +483,7 @@
       "deepscore": 72.3
     }
   ],
-  "total_value": 43835.25,
+  "total_value": 43837.090000000004,
   "total_return_pct": -12.33,
   "benchmark_return_pct": 0.0,
   "alpha_pct": 0.0,
@@ -492,6 +492,6 @@
   "max_drawdown_pct": -15.25,
   "win_rate_pct": 0.0,
   "market_regime": "HIGH_VOLATILITY",
-  "last_updated": "2026-12-03 14:39",
+  "last_updated": "2026-12-04 07:39",
   "created_date": "2026-07-06"
 }
