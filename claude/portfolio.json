@@ -3,11 +3,11 @@
   "name": "Claude AI Portföyü",
   "strategy": "Kalite+değer, seçici al + uzun tut (ROE≥%10, F/K≤35, trend üstü); backtest-kalibre",
   "initial": 50000.0,
-  "cash": 4764.14,
-  "total_value": 44716.2,
-  "return_pct": -10.57,
+  "cash": 4523.36,
+  "total_value": 44576.96,
+  "return_pct": -10.85,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-08 10:39",
+  "last_updated": "2026-12-08 11:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -15,7 +15,7 @@
       "sector": "Perakende",
       "entry": 384.0,
       "qty": 28,
-      "current": 369.0,
+      "current": 369.25,
       "stop": 345.6,
       "target": 764.16,
       "entry_ts": "2026-07-14 15:08",
@@ -27,7 +27,7 @@
       "sector": "Bankacılık",
       "entry": 31.58,
       "qty": 356,
-      "current": 28.96,
+      "current": 28.7,
       "stop": 28.42,
       "target": 62.84,
       "entry_ts": "2026-07-16 14:38",
@@ -39,7 +39,7 @@
       "sector": "Enerji",
       "entry": 323.75,
       "qty": 30,
-      "current": 329.0,
+      "current": 328.0,
       "stop": 291.38,
       "target": 644.26,
       "entry_ts": "2026-08-07 10:38",
@@ -51,11 +51,11 @@
       "sector": "Ulaştırma",
       "entry": 305.25,
       "qty": 7,
-      "current": 309.5,
+      "current": 308.5,
       "stop": 274.73,
       "target": 607.45,
       "entry_ts": "2026-11-09 11:39",
-      "score": 57.4
+      "score": 58.5
     },
     {
       "ticker": "GARAN",
@@ -63,11 +63,23 @@
       "sector": "Bankacılık",
       "entry": 136.1,
       "qty": 54,
-      "current": 134.7,
+      "current": 134.4,
       "stop": 122.49,
       "target": 270.84,
       "entry_ts": "2026-11-27 07:39",
       "score": 66.7
+    },
+    {
+      "ticker": "CCOLA",
+      "name": "Coca-Cola İçecek",
+      "sector": "Gıda",
+      "entry": 80.1,
+      "qty": 3,
+      "current": 80.1,
+      "stop": 72.09,
+      "target": 159.4,
+      "entry_ts": "2026-12-08 11:39",
+      "score": 65.3
     }
   ],
   "trades": [
@@ -223,6 +235,15 @@
       "price": 136.1,
       "amount": 7349.4,
       "reason": "Claude AI skoru 67 (>=65)"
+    },
+    {
+      "ts": "2026-12-08 11:39",
+      "side": "BUY",
+      "ticker": "CCOLA",
+      "qty": 3,
+      "price": 80.1,
+      "amount": 240.3,
+      "reason": "Claude AI skoru 65 (>=65)"
     }
   ]
 }
