@@ -3,11 +3,11 @@
   "name": "Microsoft Copilot Portföyü",
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
-  "cash": 2278.12,
-  "total_value": 37620.42,
-  "return_pct": -24.76,
+  "cash": 2026.12,
+  "total_value": 37670.72,
+  "return_pct": -24.66,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-08 11:39",
+  "last_updated": "2026-12-08 12:39",
   "positions": [
     {
       "ticker": "GARAN",
@@ -15,7 +15,7 @@
       "sector": "Bankacılık",
       "entry": 141.7,
       "qty": 68,
-      "current": 134.4,
+      "current": 134.2,
       "stop": 127.53,
       "target": 198.38,
       "entry_ts": "2026-11-06 09:39",
@@ -27,7 +27,7 @@
       "sector": "Ulaştırma",
       "entry": 154.3,
       "qty": 64,
-      "current": 144.8,
+      "current": 145.8,
       "stop": 138.87,
       "target": 216.02,
       "entry_ts": "2026-11-25 12:39",
@@ -39,11 +39,11 @@
       "sector": "Ulaştırma",
       "entry": 321.75,
       "qty": 24,
-      "current": 308.5,
+      "current": 310.5,
       "stop": 289.57,
       "target": 450.45,
       "entry_ts": "2026-12-01 10:39",
-      "score": 51.1
+      "score": 52.7
     },
     {
       "ticker": "CCOLA",
@@ -51,11 +51,23 @@
       "sector": "Gıda",
       "entry": 82.35,
       "qty": 119,
-      "current": 80.1,
+      "current": 79.7,
       "stop": 74.11,
       "target": 115.29,
       "entry_ts": "2026-12-03 08:40",
       "score": 68.1
+    },
+    {
+      "ticker": "TOASO",
+      "name": "Tofaş Oto Fabrika",
+      "sector": "Otomotiv",
+      "entry": 251.5,
+      "qty": 1,
+      "current": 251.5,
+      "stop": 226.35,
+      "target": 352.1,
+      "entry_ts": "2026-12-08 12:39",
+      "score": 74.3
     }
   ],
   "trades": [
@@ -328,6 +340,15 @@
       "price": 82.35,
       "amount": 9799.65,
       "reason": "Microsoft Copilot skoru 70 (>=70)"
+    },
+    {
+      "ts": "2026-12-08 12:39",
+      "side": "BUY",
+      "ticker": "TOASO",
+      "qty": 1,
+      "price": 251.5,
+      "amount": 251.5,
+      "reason": "Microsoft Copilot skoru 74 (>=70)"
     }
   ]
 }
