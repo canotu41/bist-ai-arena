@@ -3,11 +3,11 @@
   "name": "Codex Portföyü",
   "strategy": "Önce risk: düşük vol (ATR≤%3.6), RSI 40-68, MA50 üstü; seçici, uzun tut; backtest-kalibre",
   "initial": 50000.0,
-  "cash": 6537.46,
-  "total_value": 40880.31,
-  "return_pct": -18.24,
+  "cash": 5169.73,
+  "total_value": 40574.93,
+  "return_pct": -18.85,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-09 09:39",
+  "last_updated": "2026-12-09 10:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -15,11 +15,11 @@
       "sector": "Perakende",
       "entry": 381.5,
       "qty": 19,
-      "current": 377.25,
+      "current": 375.0,
       "stop": 343.35,
       "target": 534.1,
       "entry_ts": "2026-07-14 10:38",
-      "score": 63.7
+      "score": 64.6
     },
     {
       "ticker": "KCHOL",
@@ -27,11 +27,11 @@
       "sector": "Holding",
       "entry": 195.3,
       "qty": 38,
-      "current": 183.3,
+      "current": 181.6,
       "stop": 175.77,
       "target": 273.42,
       "entry_ts": "2026-07-16 08:38",
-      "score": 46.2
+      "score": 46.8
     },
     {
       "ticker": "GARAN",
@@ -39,7 +39,7 @@
       "sector": "Bankacılık",
       "entry": 129.4,
       "qty": 53,
-      "current": 139.2,
+      "current": 138.1,
       "stop": 116.46,
       "target": 181.16,
       "entry_ts": "2026-09-17 09:38",
@@ -51,11 +51,11 @@
       "sector": "Ulaştırma",
       "entry": 312.0,
       "qty": 19,
-      "current": 311.5,
+      "current": 307.75,
       "stop": 280.8,
       "target": 436.8,
       "entry_ts": "2026-11-26 07:39",
-      "score": 56.3
+      "score": 65.3
     },
     {
       "ticker": "PGSUS",
@@ -63,11 +63,11 @@
       "sector": "Ulaştırma",
       "entry": 154.1,
       "qty": 40,
-      "current": 147.1,
+      "current": 145.7,
       "stop": 138.69,
       "target": 215.74,
       "entry_ts": "2026-11-30 07:39",
-      "score": 67.0
+      "score": 67.9
     },
     {
       "ticker": "CCOLA",
@@ -75,11 +75,23 @@
       "sector": "Gıda",
       "entry": 79.9,
       "qty": 13,
-      "current": 79.2,
+      "current": 78.45,
       "stop": 71.91,
       "target": 111.86,
       "entry_ts": "2026-12-01 10:39",
-      "score": 62.4
+      "score": 63.2
+    },
+    {
+      "ticker": "ASELS",
+      "name": "Aselsan",
+      "sector": "Savunma",
+      "entry": 341.25,
+      "qty": 4,
+      "current": 341.25,
+      "stop": 307.12,
+      "target": 477.75,
+      "entry_ts": "2026-12-09 10:39",
+      "score": 64.5
     }
   ],
   "trades": [
@@ -424,6 +436,15 @@
       "price": 28.7,
       "amount": 1463.7,
       "reason": "STOP-LOSS (%-10.0)"
+    },
+    {
+      "ts": "2026-12-09 10:39",
+      "side": "BUY",
+      "ticker": "ASELS",
+      "qty": 4,
+      "price": 341.25,
+      "amount": 1365.0,
+      "reason": "Codex skoru 64 (>=62)"
     }
   ]
 }
