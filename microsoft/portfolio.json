@@ -4,10 +4,10 @@
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
   "cash": 2026.12,
-  "total_value": 37553.57,
-  "return_pct": -24.89,
+  "total_value": 37372.37,
+  "return_pct": -25.26,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-09 12:39",
+  "last_updated": "2026-12-09 13:39",
   "positions": [
     {
       "ticker": "GARAN",
@@ -15,11 +15,11 @@
       "sector": "Bankacılık",
       "entry": 141.7,
       "qty": 68,
-      "current": 137.2,
+      "current": 136.1,
       "stop": 127.53,
       "target": 198.38,
       "entry_ts": "2026-11-06 09:39",
-      "score": 53.5
+      "score": 55.7
     },
     {
       "ticker": "PGSUS",
@@ -27,7 +27,7 @@
       "sector": "Ulaştırma",
       "entry": 154.3,
       "qty": 64,
-      "current": 146.2,
+      "current": 146.1,
       "stop": 138.87,
       "target": 216.02,
       "entry_ts": "2026-11-25 12:39",
@@ -39,7 +39,7 @@
       "sector": "Ulaştırma",
       "entry": 321.75,
       "qty": 24,
-      "current": 308.25,
+      "current": 307.75,
       "stop": 289.57,
       "target": 450.45,
       "entry_ts": "2026-12-01 10:39",
@@ -51,11 +51,11 @@
       "sector": "Gıda",
       "entry": 82.35,
       "qty": 119,
-      "current": 77.2,
+      "current": 76.45,
       "stop": 74.11,
       "target": 115.29,
       "entry_ts": "2026-12-03 08:40",
-      "score": 58.3
+      "score": 60.1
     },
     {
       "ticker": "TOASO",
@@ -63,7 +63,7 @@
       "sector": "Otomotiv",
       "entry": 251.5,
       "qty": 1,
-      "current": 256.25,
+      "current": 257.5,
       "stop": 226.35,
       "target": 352.1,
       "entry_ts": "2026-12-08 12:39",
