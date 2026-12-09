@@ -4,10 +4,10 @@
   "strategy": "Önce risk: düşük vol (ATR≤%3.6), RSI 40-68, MA50 üstü; seçici, uzun tut; backtest-kalibre",
   "initial": 50000.0,
   "cash": 5169.73,
-  "total_value": 40597.13,
-  "return_pct": -18.81,
+  "total_value": 40572.13,
+  "return_pct": -18.86,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-09 11:39",
+  "last_updated": "2026-12-09 12:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -15,11 +15,11 @@
       "sector": "Perakende",
       "entry": 381.5,
       "qty": 19,
-      "current": 375.25,
+      "current": 376.75,
       "stop": 343.35,
       "target": 534.1,
       "entry_ts": "2026-07-14 10:38",
-      "score": 64.6
+      "score": 63.7
     },
     {
       "ticker": "KCHOL",
@@ -27,7 +27,7 @@
       "sector": "Holding",
       "entry": 195.3,
       "qty": 38,
-      "current": 181.5,
+      "current": 181.4,
       "stop": 175.77,
       "target": 273.42,
       "entry_ts": "2026-07-16 08:38",
@@ -39,7 +39,7 @@
       "sector": "Bankacılık",
       "entry": 129.4,
       "qty": 53,
-      "current": 137.4,
+      "current": 137.2,
       "stop": 116.46,
       "target": 181.16,
       "entry_ts": "2026-09-17 09:38",
@@ -51,11 +51,11 @@
       "sector": "Ulaştırma",
       "entry": 312.0,
       "qty": 19,
-      "current": 309.5,
+      "current": 308.25,
       "stop": 280.8,
       "target": 436.8,
       "entry_ts": "2026-11-26 07:39",
-      "score": 64.4
+      "score": 65.3
     },
     {
       "ticker": "PGSUS",
@@ -63,7 +63,7 @@
       "sector": "Ulaştırma",
       "entry": 154.1,
       "qty": 40,
-      "current": 146.8,
+      "current": 146.2,
       "stop": 138.69,
       "target": 215.74,
       "entry_ts": "2026-11-30 07:39",
@@ -75,7 +75,7 @@
       "sector": "Gıda",
       "entry": 79.9,
       "qty": 13,
-      "current": 77.15,
+      "current": 77.2,
       "stop": 71.91,
       "target": 111.86,
       "entry_ts": "2026-12-01 10:39",
@@ -87,11 +87,11 @@
       "sector": "Savunma",
       "entry": 341.25,
       "qty": 4,
-      "current": 340.75,
+      "current": 342.75,
       "stop": 307.12,
       "target": 477.75,
       "entry_ts": "2026-12-09 10:39",
-      "score": 60.9
+      "score": 64.5
     }
   ],
   "trades": [
