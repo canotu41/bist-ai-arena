@@ -3,11 +3,11 @@
   "name": "Claude AI Portföyü",
   "strategy": "Kalite+değer, seçici al + uzun tut (ROE≥%10, F/K≤35, trend üstü); backtest-kalibre",
   "initial": 50000.0,
-  "cash": 14535.38,
-  "total_value": 45042.83,
-  "return_pct": -9.91,
+  "cash": 4715.78,
+  "total_value": 44918.83,
+  "return_pct": -10.16,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-10 13:39",
+  "last_updated": "2026-12-10 14:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -27,7 +27,7 @@
       "sector": "Enerji",
       "entry": 323.75,
       "qty": 30,
-      "current": 334.5,
+      "current": 332.5,
       "stop": 291.38,
       "target": 644.26,
       "entry_ts": "2026-08-07 10:38",
@@ -39,7 +39,7 @@
       "sector": "Ulaştırma",
       "entry": 305.25,
       "qty": 7,
-      "current": 316.25,
+      "current": 314.0,
       "stop": 274.73,
       "target": 607.45,
       "entry_ts": "2026-11-09 11:39",
@@ -51,7 +51,7 @@
       "sector": "Bankacılık",
       "entry": 136.1,
       "qty": 54,
-      "current": 137.6,
+      "current": 137.1,
       "stop": 122.49,
       "target": 270.84,
       "entry_ts": "2026-11-27 07:39",
@@ -63,11 +63,23 @@
       "sector": "Gıda",
       "entry": 80.1,
       "qty": 3,
-      "current": 79.1,
+      "current": 78.55,
       "stop": 72.09,
       "target": 159.4,
       "entry_ts": "2026-12-08 11:39",
       "score": 62.5
+    },
+    {
+      "ticker": "TOASO",
+      "name": "Tofaş Oto Fabrika",
+      "sector": "Otomotiv",
+      "entry": 280.0,
+      "qty": 35,
+      "current": 280.0,
+      "stop": 252.0,
+      "target": 557.2,
+      "entry_ts": "2026-12-10 14:39",
+      "score": 77.8
     }
   ],
   "trades": [
@@ -241,6 +253,15 @@
       "price": 28.18,
       "amount": 10032.08,
       "reason": "STOP-LOSS (%-10.8)"
+    },
+    {
+      "ts": "2026-12-10 14:39",
+      "side": "BUY",
+      "ticker": "TOASO",
+      "qty": 35,
+      "price": 280.0,
+      "amount": 9800.0,
+      "reason": "Claude AI skoru 78 (>=65)"
     }
   ]
 }
