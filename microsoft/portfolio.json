@@ -4,10 +4,10 @@
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
   "cash": 2026.12,
-  "total_value": 39011.57,
-  "return_pct": -21.98,
+  "total_value": 39068.92,
+  "return_pct": -21.86,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-11 13:39",
+  "last_updated": "2026-12-11 14:39",
   "positions": [
     {
       "ticker": "GARAN",
@@ -39,7 +39,7 @@
       "sector": "Ulaştırma",
       "entry": 321.75,
       "qty": 24,
-      "current": 330.5,
+      "current": 332.25,
       "stop": 289.57,
       "target": 450.45,
       "entry_ts": "2026-12-01 10:39",
@@ -51,7 +51,7 @@
       "sector": "Gıda",
       "entry": 82.35,
       "qty": 119,
-      "current": 76.8,
+      "current": 76.95,
       "stop": 74.11,
       "target": 115.29,
       "entry_ts": "2026-12-03 08:40",
@@ -63,11 +63,11 @@
       "sector": "Otomotiv",
       "entry": 251.5,
       "qty": 1,
-      "current": 274.25,
+      "current": 271.75,
       "stop": 226.35,
       "target": 352.1,
       "entry_ts": "2026-12-08 12:39",
-      "score": 79.5
+      "score": 78.1
     }
   ],
   "trades": [
