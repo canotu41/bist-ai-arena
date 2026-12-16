@@ -1,11 +1,11 @@
 {
   "name": "Konsensüs (Claude) Portföyü",
   "initial": 50000.0,
-  "cash": 2196.2,
-  "total_value": 41047.96,
-  "return_pct": -17.9,
+  "cash": 2090.73,
+  "total_value": 40908.31,
+  "return_pct": -18.18,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-16 09:39",
+  "last_updated": "2026-12-16 10:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -13,7 +13,7 @@
       "sector": "Perakende",
       "entry": 384.0,
       "qty": 26,
-      "current": 385.0,
+      "current": 385.5,
       "stop": 326.4,
       "target": 537.6,
       "entry_ts": "2026-07-14 15:08",
@@ -25,7 +25,7 @@
       "sector": "Holding",
       "entry": 194.7,
       "qty": 32,
-      "current": 179.4,
+      "current": 178.9,
       "stop": 165.49,
       "target": 272.58,
       "entry_ts": "2026-07-30 11:38",
@@ -37,22 +37,10 @@
       "sector": "Enerji",
       "entry": 335.75,
       "qty": 25,
-      "current": 324.0,
+      "current": 323.5,
       "stop": 285.39,
       "target": 470.05,
       "entry_ts": "2026-08-11 08:38",
-      "agreement": 3
-    },
-    {
-      "ticker": "VAKBN",
-      "name": "VakıfBank",
-      "sector": "Bankacılık",
-      "entry": 31.82,
-      "qty": 273,
-      "current": 27.1,
-      "stop": 27.05,
-      "target": 44.55,
-      "entry_ts": "2026-08-31 12:38",
       "agreement": 3
     },
     {
@@ -61,11 +49,23 @@
       "sector": "Bankacılık",
       "entry": 34.82,
       "qty": 247,
-      "current": 30.78,
+      "current": 30.64,
       "stop": 29.6,
       "target": 48.75,
       "entry_ts": "2026-10-23 09:39",
       "agreement": 3
+    },
+    {
+      "ticker": "GARAN",
+      "name": "Garanti BBVA",
+      "sector": "Bankacılık",
+      "entry": 137.3,
+      "qty": 54,
+      "current": 137.3,
+      "stop": 116.71,
+      "target": 192.22,
+      "entry_ts": "2026-12-16 10:39",
+      "agreement": 4
     }
   ],
   "trades": [
@@ -185,6 +185,24 @@
       "price": 34.82,
       "amount": 8600.54,
       "reason": "Konsensüs: 3 AI ortak (Claude AI, Codex, Microsoft Copilot)"
+    },
+    {
+      "ts": "2026-12-16 10:39",
+      "side": "SELL",
+      "ticker": "VAKBN",
+      "qty": 273,
+      "price": 26.88,
+      "amount": 7338.24,
+      "reason": "STOP-LOSS (%-15.5)"
+    },
+    {
+      "ts": "2026-12-16 10:39",
+      "side": "BUY",
+      "ticker": "GARAN",
+      "qty": 54,
+      "price": 137.3,
+      "amount": 7414.2,
+      "reason": "Konsensüs: 4 AI ortak (DeepSeek AI, Claude AI, Codex, Microsoft Copilot)"
     }
   ]
 }
