@@ -4,10 +4,10 @@
   "strategy": "Önce risk: düşük vol (ATR≤%3.6), RSI 40-68, MA50 üstü; seçici, uzun tut; backtest-kalibre",
   "initial": 50000.0,
   "cash": 5169.73,
-  "total_value": 42051.38,
-  "return_pct": -15.9,
+  "total_value": 42045.88,
+  "return_pct": -15.91,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-16 08:39",
+  "last_updated": "2026-12-16 09:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -15,11 +15,11 @@
       "sector": "Perakende",
       "entry": 381.5,
       "qty": 19,
-      "current": 385.5,
+      "current": 385.0,
       "stop": 343.35,
       "target": 534.1,
       "entry_ts": "2026-07-14 10:38",
-      "score": 60.7
+      "score": 66.7
     },
     {
       "ticker": "KCHOL",
@@ -27,11 +27,11 @@
       "sector": "Holding",
       "entry": 195.3,
       "qty": 38,
-      "current": 179.6,
+      "current": 179.4,
       "stop": 175.77,
       "target": 273.42,
       "entry_ts": "2026-07-16 08:38",
-      "score": 55.8
+      "score": 46.8
     },
     {
       "ticker": "GARAN",
@@ -39,11 +39,11 @@
       "sector": "Bankacılık",
       "entry": 129.4,
       "qty": 53,
-      "current": 138.1,
+      "current": 137.8,
       "stop": 116.46,
       "target": 181.16,
       "entry_ts": "2026-09-17 09:38",
-      "score": 73.2
+      "score": 73.8
     },
     {
       "ticker": "THYAO",
@@ -51,7 +51,7 @@
       "sector": "Ulaştırma",
       "entry": 312.0,
       "qty": 19,
-      "current": 335.75,
+      "current": 336.25,
       "stop": 280.8,
       "target": 436.8,
       "entry_ts": "2026-11-26 07:39",
@@ -63,7 +63,7 @@
       "sector": "Ulaştırma",
       "entry": 154.1,
       "qty": 40,
-      "current": 164.9,
+      "current": 165.6,
       "stop": 138.69,
       "target": 215.74,
       "entry_ts": "2026-11-30 07:39",
@@ -87,11 +87,11 @@
       "sector": "Savunma",
       "entry": 341.25,
       "qty": 4,
-      "current": 350.75,
+      "current": 348.25,
       "stop": 307.12,
       "target": 477.75,
       "entry_ts": "2026-12-09 10:39",
-      "score": 57.9
+      "score": 59.4
     }
   ],
   "trades": [
