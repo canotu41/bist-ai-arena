@@ -4,10 +4,10 @@
   "strategy": "Önce risk: düşük vol (ATR≤%3.6), RSI 40-68, MA50 üstü; seçici, uzun tut; backtest-kalibre",
   "initial": 50000.0,
   "cash": 5169.73,
-  "total_value": 41839.98,
-  "return_pct": -16.32,
+  "total_value": 41692.38,
+  "return_pct": -16.62,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-16 12:39",
+  "last_updated": "2026-12-16 13:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -15,11 +15,11 @@
       "sector": "Perakende",
       "entry": 381.5,
       "qty": 19,
-      "current": 382.0,
+      "current": 382.25,
       "stop": 343.35,
       "target": 534.1,
       "entry_ts": "2026-07-14 10:38",
-      "score": 68.2
+      "score": 67.6
     },
     {
       "ticker": "KCHOL",
@@ -27,7 +27,7 @@
       "sector": "Holding",
       "entry": 195.3,
       "qty": 38,
-      "current": 178.8,
+      "current": 179.2,
       "stop": 175.77,
       "target": 273.42,
       "entry_ts": "2026-07-16 08:38",
@@ -39,11 +39,11 @@
       "sector": "Bankacılık",
       "entry": 129.4,
       "qty": 53,
-      "current": 136.7,
+      "current": 136.5,
       "stop": 116.46,
       "target": 181.16,
       "entry_ts": "2026-09-17 09:38",
-      "score": 73.8
+      "score": 73.2
     },
     {
       "ticker": "THYAO",
@@ -51,11 +51,11 @@
       "sector": "Ulaştırma",
       "entry": 312.0,
       "qty": 19,
-      "current": 334.0,
+      "current": 330.0,
       "stop": 280.8,
       "target": 436.8,
       "entry_ts": "2026-11-26 07:39",
-      "score": 59.0
+      "score": 68.9
     },
     {
       "ticker": "PGSUS",
@@ -63,11 +63,11 @@
       "sector": "Ulaştırma",
       "entry": 154.1,
       "qty": 40,
-      "current": 165.2,
+      "current": 163.5,
       "stop": 138.69,
       "target": 215.74,
       "entry_ts": "2026-11-30 07:39",
-      "score": 63.7
+      "score": 69.7
     },
     {
       "ticker": "CCOLA",
@@ -75,7 +75,7 @@
       "sector": "Gıda",
       "entry": 79.9,
       "qty": 13,
-      "current": 79.75,
+      "current": 79.6,
       "stop": 71.91,
       "target": 111.86,
       "entry_ts": "2026-12-01 10:39",
@@ -87,7 +87,7 @@
       "sector": "Savunma",
       "entry": 341.25,
       "qty": 4,
-      "current": 345.5,
+      "current": 342.75,
       "stop": 307.12,
       "target": 477.75,
       "entry_ts": "2026-12-09 10:39",
