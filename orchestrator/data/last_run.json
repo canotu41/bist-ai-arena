@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-17 10:39:31",
+  "ts": "2026-12-17 11:39:37",
   "health": {
     "ok": true,
     "live": 24,
@@ -23,15 +23,15 @@
   "leaderboard": [
     {
       "name": "Claude AI",
-      "return_pct": -8.37
+      "return_pct": -8.38
     },
     {
       "name": "DeepSeek AI",
-      "return_pct": -11.26
+      "return_pct": -11.37
     },
     {
       "name": "Codex",
-      "return_pct": -15.54
+      "return_pct": -15.5
     },
     {
       "name": "Konsensüs (Claude)",
@@ -39,7 +39,7 @@
     },
     {
       "name": "Microsoft Copilot",
-      "return_pct": -20.16
+      "return_pct": -20.1
     }
   ]
 }
