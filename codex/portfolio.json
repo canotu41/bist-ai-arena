@@ -4,10 +4,10 @@
   "strategy": "Önce risk: düşük vol (ATR≤%3.6), RSI 40-68, MA50 üstü; seçici, uzun tut; backtest-kalibre",
   "initial": 50000.0,
   "cash": 5169.73,
-  "total_value": 42897.73,
-  "return_pct": -14.2,
+  "total_value": 42801.63,
+  "return_pct": -14.4,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-21 14:39",
+  "last_updated": "2026-12-22 07:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -15,7 +15,7 @@
       "sector": "Perakende",
       "entry": 381.5,
       "qty": 19,
-      "current": 397.5,
+      "current": 396.75,
       "stop": 343.35,
       "target": 534.1,
       "entry_ts": "2026-07-14 10:38",
@@ -27,11 +27,11 @@
       "sector": "Holding",
       "entry": 195.3,
       "qty": 38,
-      "current": 181.6,
+      "current": 181.2,
       "stop": 175.77,
       "target": 273.42,
       "entry_ts": "2026-07-16 08:38",
-      "score": 48.9
+      "score": 56.4
     },
     {
       "ticker": "GARAN",
@@ -39,11 +39,11 @@
       "sector": "Bankacılık",
       "entry": 129.4,
       "qty": 53,
-      "current": 141.9,
+      "current": 140.3,
       "stop": 116.46,
       "target": 181.16,
       "entry_ts": "2026-09-17 09:38",
-      "score": 74.5
+      "score": 76.8
     },
     {
       "ticker": "THYAO",
@@ -51,11 +51,11 @@
       "sector": "Ulaştırma",
       "entry": 312.0,
       "qty": 19,
-      "current": 340.0,
+      "current": 339.5,
       "stop": 280.8,
       "target": 436.8,
       "entry_ts": "2026-11-26 07:39",
-      "score": 65.0
+      "score": 64.4
     },
     {
       "ticker": "PGSUS",
@@ -63,7 +63,7 @@
       "sector": "Ulaştırma",
       "entry": 154.1,
       "qty": 40,
-      "current": 171.2,
+      "current": 172.2,
       "stop": 138.69,
       "target": 215.74,
       "entry_ts": "2026-11-30 07:39",
@@ -75,11 +75,11 @@
       "sector": "Gıda",
       "entry": 79.9,
       "qty": 13,
-      "current": 78.0,
+      "current": 77.05,
       "stop": 71.91,
       "target": 111.86,
       "entry_ts": "2026-12-01 10:39",
-      "score": 59.6
+      "score": 55.7
     },
     {
       "ticker": "ASELS",
