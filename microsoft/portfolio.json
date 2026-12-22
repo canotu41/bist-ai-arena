@@ -3,11 +3,11 @@
   "name": "Microsoft Copilot Portföyü",
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
-  "cash": 2026.12,
-  "total_value": 40046.37,
-  "return_pct": -19.91,
+  "cash": 11135.17,
+  "total_value": 39981.57,
+  "return_pct": -20.04,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-22 08:39",
+  "last_updated": "2026-12-22 09:39",
   "positions": [
     {
       "ticker": "GARAN",
@@ -19,7 +19,7 @@
       "stop": 127.53,
       "target": 198.38,
       "entry_ts": "2026-11-06 09:39",
-      "score": 75.8
+      "score": 75.3
     },
     {
       "ticker": "PGSUS",
@@ -27,7 +27,7 @@
       "sector": "Ulaştırma",
       "entry": 154.3,
       "qty": 64,
-      "current": 170.5,
+      "current": 170.4,
       "stop": 138.87,
       "target": 216.02,
       "entry_ts": "2026-11-25 12:39",
@@ -39,23 +39,11 @@
       "sector": "Ulaştırma",
       "entry": 321.75,
       "qty": 24,
-      "current": 337.0,
+      "current": 335.75,
       "stop": 289.57,
       "target": 450.45,
       "entry_ts": "2026-12-01 10:39",
-      "score": 71.6
-    },
-    {
-      "ticker": "CCOLA",
-      "name": "Coca-Cola İçecek",
-      "sector": "Gıda",
-      "entry": 82.35,
-      "qty": 119,
-      "current": 76.8,
-      "stop": 74.11,
-      "target": 115.29,
-      "entry_ts": "2026-12-03 08:40",
-      "score": 51.5
+      "score": 71.0
     },
     {
       "ticker": "TOASO",
@@ -63,11 +51,11 @@
       "sector": "Otomotiv",
       "entry": 251.5,
       "qty": 1,
-      "current": 286.25,
+      "current": 288.0,
       "stop": 226.35,
       "target": 352.1,
       "entry_ts": "2026-12-08 12:39",
-      "score": 77.7
+      "score": 68.7
     }
   ],
   "trades": [
@@ -349,6 +337,15 @@
       "price": 251.5,
       "amount": 251.5,
       "reason": "Microsoft Copilot skoru 74 (>=70)"
+    },
+    {
+      "ts": "2026-12-22 09:39",
+      "side": "SELL",
+      "ticker": "CCOLA",
+      "qty": 119,
+      "price": 76.7,
+      "amount": 9127.3,
+      "reason": "SKOR düştü (38 < 40)"
     }
   ]
 }
