@@ -15,9 +15,9 @@
       "take_profit": 265.28,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 179.9,
-      "unrealized_pnl": -381.79999999999984,
-      "unrealized_pnl_pct": -8.447837150127224,
+      "current_price": 179.7,
+      "unrealized_pnl": -386.40000000000026,
+      "unrealized_pnl_pct": -8.549618320610692,
       "days_held": 0,
       "deepscore_at_entry": 62.4
     },
@@ -51,9 +51,9 @@
       "take_profit": 179.96,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 141.4,
-      "unrealized_pnl": 437.3999999999997,
-      "unrealized_pnl_pct": 6.076519129782441,
+      "current_price": 141.0,
+      "unrealized_pnl": 415.7999999999994,
+      "unrealized_pnl_pct": 5.7764441110277485,
       "days_held": 0,
       "deepscore_at_entry": 64.0
     },
@@ -87,9 +87,9 @@
       "take_profit": 191.84,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 168.5,
-      "unrealized_pnl": 396.0000000000001,
-      "unrealized_pnl_pct": 18.578465869106267,
+      "current_price": 168.1,
+      "unrealized_pnl": 390.0,
+      "unrealized_pnl_pct": 18.296973961998596,
       "days_held": 0,
       "deepscore_at_entry": 63.8
     },
@@ -123,9 +123,9 @@
       "take_profit": 464.74,
       "trailing_stop_active": false,
       "trailing_stop_level": 0.0,
-      "current_price": 361.25,
-      "unrealized_pnl": 306.0,
-      "unrealized_pnl_pct": 4.938271604938271,
+      "current_price": 363.25,
+      "unrealized_pnl": 342.0,
+      "unrealized_pnl_pct": 5.519244734931009,
       "days_held": 0,
       "deepscore_at_entry": 65.7
     }
@@ -509,15 +509,15 @@
       "deepscore": 65.7
     }
   ],
-  "total_value": 45322.420000000006,
-  "total_return_pct": -9.36,
+  "total_value": 45326.22,
+  "total_return_pct": -9.35,
   "benchmark_return_pct": 0.0,
   "alpha_pct": 0.0,
   "week": 0,
-  "current_drawdown_pct": -9.36,
+  "current_drawdown_pct": -9.35,
   "max_drawdown_pct": -15.25,
   "win_rate_pct": 0.0,
   "market_regime": "SIDEWAYS",
-  "last_updated": "2026-12-22 11:38",
+  "last_updated": "2026-12-22 12:38",
   "created_date": "2026-07-06"
 }
