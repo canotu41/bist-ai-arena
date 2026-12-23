@@ -3,11 +3,11 @@
   "name": "Microsoft Copilot Portföyü",
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
-  "cash": 11135.17,
-  "total_value": 39715.67,
-  "return_pct": -20.57,
+  "cash": 2043.52,
+  "total_value": 39826.32,
+  "return_pct": -20.35,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-23 07:39",
+  "last_updated": "2026-12-23 08:39",
   "positions": [
     {
       "ticker": "GARAN",
@@ -15,11 +15,11 @@
       "sector": "Bankacılık",
       "entry": 141.7,
       "qty": 68,
-      "current": 140.6,
+      "current": 140.9,
       "stop": 127.53,
       "target": 198.38,
       "entry_ts": "2026-11-06 09:39",
-      "score": 77.6
+      "score": 81.5
     },
     {
       "ticker": "PGSUS",
@@ -27,11 +27,11 @@
       "sector": "Ulaştırma",
       "entry": 154.3,
       "qty": 64,
-      "current": 166.3,
+      "current": 167.4,
       "stop": 138.87,
       "target": 216.02,
       "entry_ts": "2026-11-25 12:39",
-      "score": 76.6
+      "score": 79.8
     },
     {
       "ticker": "THYAO",
@@ -39,11 +39,11 @@
       "sector": "Ulaştırma",
       "entry": 321.75,
       "qty": 24,
-      "current": 337.0,
+      "current": 338.5,
       "stop": 289.57,
       "target": 450.45,
       "entry_ts": "2026-12-01 10:39",
-      "score": 69.6
+      "score": 76.1
     },
     {
       "ticker": "TOASO",
@@ -51,11 +51,23 @@
       "sector": "Otomotiv",
       "entry": 251.5,
       "qty": 1,
-      "current": 288.5,
+      "current": 290.5,
       "stop": 226.35,
       "target": 352.1,
       "entry_ts": "2026-12-08 12:39",
       "score": 68.7
+    },
+    {
+      "ticker": "BIMAS",
+      "name": "BİM Mağazalar",
+      "sector": "Perakende",
+      "entry": 394.5,
+      "qty": 23,
+      "current": 394.5,
+      "stop": 355.05,
+      "target": 552.3,
+      "entry_ts": "2026-12-23 08:39",
+      "score": 71.1
     }
   ],
   "trades": [
@@ -346,6 +358,15 @@
       "price": 76.7,
       "amount": 9127.3,
       "reason": "SKOR düştü (38 < 40)"
+    },
+    {
+      "ts": "2026-12-23 08:39",
+      "side": "BUY",
+      "ticker": "BIMAS",
+      "qty": 23,
+      "price": 394.5,
+      "amount": 9073.5,
+      "reason": "Microsoft Copilot skoru 71 (>=70)"
     }
   ]
 }
