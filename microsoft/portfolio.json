@@ -4,10 +4,10 @@
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
   "cash": 2043.52,
-  "total_value": 39702.52,
-  "return_pct": -20.59,
+  "total_value": 40076.17,
+  "return_pct": -19.85,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-23 14:39",
+  "last_updated": "2026-12-24 07:39",
   "positions": [
     {
       "ticker": "GARAN",
@@ -15,11 +15,11 @@
       "sector": "Bankacılık",
       "entry": 141.7,
       "qty": 68,
-      "current": 139.7,
+      "current": 141.4,
       "stop": 127.53,
       "target": 198.38,
       "entry_ts": "2026-11-06 09:39",
-      "score": 76.8
+      "score": 76.0
     },
     {
       "ticker": "PGSUS",
@@ -27,11 +27,11 @@
       "sector": "Ulaştırma",
       "entry": 154.3,
       "qty": 64,
-      "current": 167.6,
+      "current": 169.3,
       "stop": 138.87,
       "target": 216.02,
       "entry_ts": "2026-11-25 12:39",
-      "score": 79.8
+      "score": 78.8
     },
     {
       "ticker": "THYAO",
@@ -39,7 +39,7 @@
       "sector": "Ulaştırma",
       "entry": 321.75,
       "qty": 24,
-      "current": 339.5,
+      "current": 343.5,
       "stop": 289.57,
       "target": 450.45,
       "entry_ts": "2026-12-01 10:39",
@@ -51,7 +51,7 @@
       "sector": "Otomotiv",
       "entry": 251.5,
       "qty": 1,
-      "current": 292.0,
+      "current": 293.5,
       "stop": 226.35,
       "target": 352.1,
       "entry_ts": "2026-12-08 12:39",
@@ -63,11 +63,11 @@
       "sector": "Perakende",
       "entry": 394.5,
       "qty": 23,
-      "current": 391.0,
+      "current": 393.25,
       "stop": 355.05,
       "target": 552.3,
       "entry_ts": "2026-12-23 08:39",
-      "score": 72.7
+      "score": 69.1
     }
   ],
   "trades": [
