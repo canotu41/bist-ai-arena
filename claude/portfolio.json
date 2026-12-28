@@ -4,10 +4,10 @@
   "strategy": "Kalite+değer, seçici al + uzun tut (ROE≥%10, F/K≤35, trend üstü); backtest-kalibre",
   "initial": 50000.0,
   "cash": 4715.78,
-  "total_value": 46099.28,
-  "return_pct": -7.8,
+  "total_value": 46233.28,
+  "return_pct": -7.53,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-28 07:39",
+  "last_updated": "2026-12-28 08:39",
   "positions": [
     {
       "ticker": "BIMAS",
@@ -27,7 +27,7 @@
       "sector": "Enerji",
       "entry": 323.75,
       "qty": 30,
-      "current": 348.0,
+      "current": 349.5,
       "stop": 291.38,
       "target": 644.26,
       "entry_ts": "2026-08-07 10:38",
@@ -39,7 +39,7 @@
       "sector": "Ulaştırma",
       "entry": 305.25,
       "qty": 7,
-      "current": 331.25,
+      "current": 331.75,
       "stop": 274.73,
       "target": 607.45,
       "entry_ts": "2026-11-09 11:39",
@@ -51,7 +51,7 @@
       "sector": "Bankacılık",
       "entry": 136.1,
       "qty": 54,
-      "current": 138.2,
+      "current": 138.8,
       "stop": 122.49,
       "target": 270.84,
       "entry_ts": "2026-11-27 07:39",
@@ -63,11 +63,11 @@
       "sector": "Gıda",
       "entry": 80.1,
       "qty": 3,
-      "current": 76.15,
+      "current": 76.35,
       "stop": 72.09,
       "target": 159.4,
       "entry_ts": "2026-12-08 11:39",
-      "score": 56.2
+      "score": 55.5
     },
     {
       "ticker": "TOASO",
@@ -75,11 +75,11 @@
       "sector": "Otomotiv",
       "entry": 280.0,
       "qty": 35,
-      "current": 286.5,
+      "current": 288.0,
       "stop": 252.0,
       "target": 557.2,
       "entry_ts": "2026-12-10 14:39",
-      "score": 71.1
+      "score": 70.1
     }
   ],
   "trades": [
