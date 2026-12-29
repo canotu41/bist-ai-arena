@@ -4,10 +4,10 @@
   "strategy": "Momentum/trend: 20g değişim≥%4, MA20>MA50 kırılım; kazananı bırak; backtest-kalibre (alfa ~%-2)",
   "initial": 50000.0,
   "cash": 2043.52,
-  "total_value": 39815.07,
-  "return_pct": -20.37,
+  "total_value": 39852.52,
+  "return_pct": -20.29,
   "created": "2026-07-14 12:11",
-  "last_updated": "2026-12-29 11:39",
+  "last_updated": "2026-12-29 12:39",
   "positions": [
     {
       "ticker": "GARAN",
@@ -27,7 +27,7 @@
       "sector": "Ulaştırma",
       "entry": 154.3,
       "qty": 64,
-      "current": 162.6,
+      "current": 162.9,
       "stop": 138.87,
       "target": 216.02,
       "entry_ts": "2026-11-25 12:39",
@@ -39,7 +39,7 @@
       "sector": "Ulaştırma",
       "entry": 321.75,
       "qty": 24,
-      "current": 334.0,
+      "current": 334.75,
       "stop": 289.57,
       "target": 450.45,
       "entry_ts": "2026-12-01 10:39",
@@ -51,11 +51,11 @@
       "sector": "Otomotiv",
       "entry": 251.5,
       "qty": 1,
-      "current": 295.0,
+      "current": 295.25,
       "stop": 226.35,
       "target": 352.1,
       "entry_ts": "2026-12-08 12:39",
-      "score": 70.5
+      "score": 68.3
     },
     {
       "ticker": "BIMAS",
