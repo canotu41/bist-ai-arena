@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-30 07:39:37",
+  "ts": "2026-12-30 08:39:20",
   "health": {
     "ok": true,
     "live": 24,
@@ -12,9 +12,9 @@
   "consensus_tickers": [
     "GARAN",
     "THYAO",
-    "BIMAS",
-    "TOASO",
     "PGSUS",
+    "TOASO",
+    "BIMAS",
     "ASELS",
     "TUPRS",
     "CCOLA",
@@ -23,23 +23,23 @@
   "leaderboard": [
     {
       "name": "Claude AI",
-      "return_pct": -4.55
+      "return_pct": -4.65
     },
     {
       "name": "DeepSeek AI",
-      "return_pct": -6.51
+      "return_pct": -6.69
     },
     {
       "name": "Konsensüs (Claude)",
-      "return_pct": -12.33
+      "return_pct": -11.99
     },
     {
       "name": "Codex",
-      "return_pct": -13.23
+      "return_pct": -13.17
     },
     {
       "name": "Microsoft Copilot",
-      "return_pct": -19.02
+      "return_pct": -19.08
     }
   ]
 }
